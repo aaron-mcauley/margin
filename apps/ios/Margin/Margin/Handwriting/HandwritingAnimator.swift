@@ -114,7 +114,6 @@ final class HandwritingAnimator {
             )
 
             // Small pen lift between strokes.
-            try? await Task.sleep(nanoseconds: 35_000_000)
         }
     }
 }

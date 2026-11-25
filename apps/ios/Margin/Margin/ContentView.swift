@@ -47,7 +47,7 @@ struct ContentView: View {
                             x: answerPosition.x,
                             y: answerPosition.y,
                             averageLineHeight: 24,
-                            width: 2,
+                            width: 4,
                             color: "#000000",
                             maxWidth: max(
                                 100,
@@ -69,7 +69,7 @@ struct ContentView: View {
                             canvasView: canvasView
                         )
                         
-                        await animator.animate(strokes: strokes)
+                        await animator.animate( strokes: strokes, pointsPerSecond: 600)
                         
                         statusText = "Ready"
                         
