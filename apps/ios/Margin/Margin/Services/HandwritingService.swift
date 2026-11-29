@@ -10,7 +10,7 @@ import Foundation
 
 struct HandwritingService {
     // Use the same Mac LAN address as AIService.swift.
-    private let baseURL = "http://192.168.1.142:3001"
+    private let baseURL = "http://192.168.1.25:3001"
 
     func generate(
         text: String,

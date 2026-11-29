@@ -47,7 +47,7 @@ struct ContentView: View {
                             x: answerPosition.x,
                             y: answerPosition.y,
                             averageLineHeight: 24,
-                            width: 4,
+                            width: 3,
                             color: "#000000",
                             maxWidth: max(
                                 100,
